@@ -1,0 +1,13 @@
+{
+  "version": "1.1.5",
+  "date": "2026-12-19T09:55:38.110Z",
+  "url": "https://github.com/devmobileapp001-glitch/quan-ly-ban-hang-web/releases/download/v1.1.5/QuanLyBanHang-Setup-1.1.5.exe",
+  "size": 122144526,
+  "sha256": "d16e8a020813c563cd4ff6f886512862fa1befd18cd3c407dbfa3c0fdaac87c7",
+  "notes": [
+    "Bổ sung hàng đợi in tuần tự FIFO cho cửa hàng in đơn liên tục tần suất cao: không đè lệnh trên Windows Print Spooler, 1 đơn lỗi không làm kẹt các đơn sau",
+    "Cửa sổ in ẩn không cướp focus bàn phím của máy quét mã vạch và cache danh sách máy in 30 giây tránh khựng do EnumPrinters",
+    "Tối ưu thanh toán liên tục: trừ tồn trực tiếp trên RAM (không nạp lại 100.000 mã qua IPC sau mỗi đơn) và gửi lệnh in ngay lập tức",
+    "Tối ưu ô quét mã vạch đạt 0 re-render React mỗi lượt quét và hỗ trợ mã vạch 1D dài tới 48 ký tự"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": "1.3.1",
+  "versionCode": 5,
+  "date": "2026-12-17T13:43:11.858Z",
+  "url": "https://github.com/devmobileapp001-glitch/quan-ly-ban-hang-web/releases/download/android-v1.3.1/DexViet-Analytics-1.3.1.apk",
+  "size": 1790261,
+  "sha256": "8c2f7a744f1f8a3c3c6039232b2f722ea558681ad75ccff11b2235e804f8d0f2",
+  "minAndroid": "8.0",
+  "minSdk": 26,
+  "notes": [
+    "Cập nhật nợ còn lại thực tế theo từng hóa đơn khi khách trả nợ",
+    "Mục Thu chi: bỏ Thu khác, thay bằng Thu bán hàng (hiển thị Thu bán hàng / Thu nợ / Chi)",
+    "Sửa lỗi thoát app khi bấm nút Dưới định mức ở danh sách hàng hóa"
+  ]
+}
