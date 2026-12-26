@@ -1,0 +1,12 @@
+{
+  "version": "1.2.3",
+  "date": "2026-12-23T14:44:21.273Z",
+  "url": "https://github.com/devmobileapp001-glitch/quan-ly-ban-hang-web/releases/download/v1.2.3/QuanLyBanHang-Setup-1.2.3.exe",
+  "size": 122160968,
+  "sha256": "95b656d423669dbfabae20fb7db330c02c359cda6bf41f51fb5426abd79cc1f1",
+  "notes": [
+    "Sửa hàng hóa và phiếu nhập từ điện thoại: chủ cửa hàng / Admin phụ thêm, sửa, xóa hàng hóa, xem chi tiết và hủy phiếu nhập trên app Android 1.4.0; máy tính tự thực hiện, hiện thông báo và ghi vào Lịch sử thao tác.",
+    "Đồng bộ lên GitHub: chọn được các mục muốn gửi (hàng hóa, hóa đơn, khách hàng, phiếu nhập…) hoặc gửi đầy đủ như trước.",
+    "Màn hình bán hàng: số lượng và giá bán trong giỏ to, đậm, dễ nhìn hơn."
+  ]
+}

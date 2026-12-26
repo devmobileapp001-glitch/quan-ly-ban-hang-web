@@ -1,0 +1,12 @@
+{
+  "version": "1.3.0",
+  "date": "2026-12-26T14:54:06.359Z",
+  "url": "https://github.com/devmobileapp001-glitch/quan-ly-ban-hang-web/releases/download/moi-v1.3.0/DexViet-GiaoDienMoi-Setup-1.3.0.exe",
+  "size": 122293433,
+  "sha256": "66a1504a7bb7329382247691d7dfb6cbb17a39f8995782f25062be0d0efab9ae",
+  "notes": [
+    "Màn hình bán hàng mới: nút Thanh toán luôn hiện kèm số tiền, tiền thừa hiện ngay phía trên, có nút − / + số lượng, ô chọn cách trả tiền lớn, ô chọn nhanh hiện tồn kho.",
+    "Menu gom thành 7 nhóm luôn thấy hết, các trang cùng nhóm là tab phía trên; nhấn Ctrl+K để tìm nhanh trang hoặc thiết lập, gõ không cần dấu.",
+    "Tổng quan và màn hình đăng nhập làm lại; bảng rộng hơn, đầu cột đứng yên khi cuộn; màu và chữ mới dễ đọc hơn."
+  ]
+}

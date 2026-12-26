@@ -1,0 +1,15 @@
+{
+  "version": "1.4.0",
+  "versionCode": 6,
+  "date": "2026-12-23T14:43:08.901Z",
+  "url": "https://github.com/devmobileapp001-glitch/quan-ly-ban-hang-web/releases/download/android-v1.4.0/DexViet-Analytics-1.4.0.apk",
+  "size": 1823029,
+  "sha256": "6ca323041156ad35c629cd0c4f77d8a0bb5a4e47f407d922591cd6c224b0fe3b",
+  "minAndroid": "8.0",
+  "minSdk": 26,
+  "notes": [
+    "Hàng hóa: thêm, sửa (tên, giá bán từng đơn vị, nhóm, mã vạch, định mức tồn) và xóa ngay trên điện thoại",
+    "Phiếu nhập: xem chi tiết từng phiếu 90 ngày gần nhất và hủy phiếu nhập từ xa",
+    "Máy tính của cửa hàng tự thực hiện rồi gửi số liệu mới về app (cần phần mềm máy tính bản 1.2.3 trở lên)"
+  ]
+}
